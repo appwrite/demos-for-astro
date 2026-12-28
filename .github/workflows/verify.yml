@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   verify:
-    uses: appwrite/renovate-config/.github/workflows/verify.yml@bb2df5946febc0bde7c05bf43935b9b2f7885842 # main
+    uses: appwrite/renovate-config/.github/workflows/verify.yml@b335c4c116665686b7de2392c2ea8db21197b175 # main
